@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>S BEAUTY — Салон-бутик Софии Шевцовой | Ростов-на-Дону</title>
+  <meta name="description" content="Салон-бутик Софии Шевцовой (S BEAUTY) в Ростове-на-Дону, ул. Шаумяна, 47В. Волосы, маникюр, педикюр, макияж, массаж и уход. Удобный расчёт стоимости и запись за 3 клика." />
+  <meta name="theme-color" content="#FBFBF9" />
+  <link rel="icon" type="image/jpeg" href="assets/logo-olive.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Slim Translucent Header -->
+  <header class="site-header" id="top">
+    <div class="wide-shell header-inner">
+      <a class="brand" href="#top">
+        <img class="brand-logo" src="assets/logo-olive.jpg" alt="S BEAUTY" width="32" height="32" />
+        <span class="brand-name">S BEAUTY</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Навигация">
+        <a href="#services">Услуги и расчёт</a>
+        <a href="#space">Пространство</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <button type="button" class="btn btn-primary btn-sm" data-open-booking>
+        Записаться
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Full-Bleed Split 50/50 Hero -->
+    <section class="hero">
+      <div class="hero-split">
+        <div class="hero-left">
+          <div class="hero-copy">
+            <p class="hero-meta hero-anim hero-anim-1" id="hero-meta">Ростов-на-Дону · ул. Шаумяна, 47В · 09:00–19:00</p>
+            <h1 class="hero-title hero-anim hero-anim-2">Салон-бутик<br />Софии Шевцовой</h1>
+            <p class="hero-sub hero-anim hero-anim-3">Волосы, ногти, макияж, уход и LPG-массаж. Онлайн-запись в три клика.</p>
+
+            <div class="hero-actions hero-anim hero-anim-4">
+              <button type="button" class="btn btn-primary btn-lg" data-open-booking>Записаться онлайн</button>
+              <a href="#services" class="btn-link">Рассчитать услуги ↓</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right hero-anim-media">
+          <img
+            src="assets/interior-styling.jpg"
+            alt="Зал стилистов салона-бутика Софии Шевцовой"
+            width="1000"
+            height="750"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Full-Width Services & Integrated Calculation Bar -->
+    <section class="services-section reveal" id="services">
+      <div class="wide-shell">
+        <div class="services-header-row">
+          <h2 class="section-title">Услуги и расчёт</h2>
+
+          <div class="search-field">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+            </svg>
+            <input
+              type="search"
+              id="service-search"
+              placeholder="Поиск по услугам..."
+              autocomplete="off"
+              aria-label="Поиск услуги"
+            />
+            <button type="button" id="search-clear" class="search-clear" hidden aria-label="Сбросить поиск">×</button>
+          </div>
+        </div>
+
+        <!-- Full-Width Even Segmented Control -->
+        <div class="segmented-scroll">
+          <div class="segmented-control" id="category-segments" role="tablist" aria-label="Категории услуг"></div>
+        </div>
+
+        <!-- Unified Apple Bento Card: 3-Column Grid + Integrated Calculation Bar -->
+        <div class="calc-card" id="calc-card">
+          <div id="services-list" class="services-bento-grid" aria-live="polite"></div>
+
+          <!-- Integrated Calculation & Booking Strip -->
+          <div class="calc-bar" id="calc-bar">
+            <div class="calc-bar-left" id="calc-bar-left">
+              <span class="calc-empty-hint">Нажмите на нужные услуги выше, чтобы рассчитать стоимость визита</span>
+            </div>
+
+            <div class="calc-bar-right">
+              <div class="calc-total-wrap">
+                <span class="calc-total-label" id="calc-total-label">Ориентировочно</span>
+                <strong class="calc-total-value" id="calc-total-value">0 ₽</strong>
+              </div>
+              <div class="calc-bar-buttons">
+                <button type="button" class="btn btn-secondary btn-sm" id="calc-clear-btn" hidden>Сбросить</button>
+                <button type="button" class="btn btn-primary" id="calc-book-btn">
+                  Записаться
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="price-footnote" id="price-footnote">
+          Цены с отметкой «от» зависят от длины, густоты и сложности работы.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. Edge-to-Edge Plexiglass Carousel -->
+    <section class="space-section reveal" id="space">
+      <div class="wide-shell space-head">
+        <div>
+          <h2 class="section-title">Пространство и уход</h2>
+          <p class="muted-note">TIGI Bed Head · Hadat · Philip Kingsley · Balman</p>
+        </div>
+
+        <div class="carousel-dots" id="carousel-dots" aria-label="Индикатор слайдов"></div>
+      </div>
+
+      <div class="carousel-stage">
+        <button type="button" class="carousel-glass-arrow is-prev" id="carousel-prev" aria-label="Предыдущее фото">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m15 18-6-6 6-6"/>
+          </svg>
+        </button>
+
+        <div class="carousel-viewport" id="carousel-viewport">
+          <div class="carousel-track" id="gallery-grid"></div>
+        </div>
+
+        <button type="button" class="carousel-glass-arrow is-next" id="carousel-next" aria-label="Следующее фото">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m9 18 6-6-6-6"/>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- 4. Split Contacts & Treated Facade Photo -->
+    <section class="contacts-section reveal" id="contacts">
+      <div class="contacts-split">
+        <div class="contacts-left">
+          <div class="contacts-inner">
+            <h2 class="section-title">Контакты</h2>
+
+            <div class="info-group">
+              <div class="info-row">
+                <span class="info-label">Адрес</span>
+                <div class="info-value">
+                  <button type="button" class="inline-copy" id="copy-address-btn" title="Нажмите, чтобы скопировать адрес">
+                    Ростов-на-Дону, ул. Шаумяна, 47В
+                  </button>
+                  <div class="inline-links">
+                    <a href="https://yandex.ru/maps/?text=%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83%2C%20%D1%83%D0%BB.%20%D0%A8%D0%B0%D1%83%D0%BC%D1%8F%D0%BD%D0%B0%2C%2047%D0%92" target="_blank" rel="noopener noreferrer">Яндекс Карты ↗</a>
+                    <a href="https://2gis.ru/rostov/search/%D1%83%D0%BB.%20%D0%A8%D0%B0%D1%83%D0%BC%D1%8F%D0%BD%D0%B0%2C%2047%D0%92" target="_blank" rel="noopener noreferrer">2ГИС ↗</a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83,+%D1%83%D0%BB.+%D0%A8%D0%B0%D1%83%D0%BC%D1%8F%D0%BD%D0%B0,+47%D0%92" target="_blank" rel="noopener noreferrer">Google ↗</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="info-row">
+                <span class="info-label">График</span>
+                <div class="info-value" id="contacts-hours-text">Ежедневно, 09:00–19:00</div>
+              </div>
+
+              <div class="info-row">
+                <span class="info-label">Телефон</span>
+                <div class="info-value">
+                  <a class="phone-link" href="tel:+79281704460">+7 (928) 170-44-60</a>
+                </div>
+              </div>
+
+              <div class="info-row">
+                <span class="info-label">Связь</span>
+                <div class="info-value">
+                  <div class="inline-links">
+                    <a href="https://n1408120.yclients.com/" target="_blank" rel="noopener noreferrer">YCLIENTS ↗</a>
+                    <a href="https://wa.me/79281704460" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+                    <a href="https://t.me/salon_butik_sofii_shevcovoi" target="_blank" rel="noopener noreferrer">Telegram ↗</a>
+                    <a href="https://vk.com/salonbutik.sofiishevtcovoi" target="_blank" rel="noopener noreferrer">ВКонтакте ↗</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="info-row">
+                <span class="info-label">Бутик одежды</span>
+                <div class="info-value">
+                  <div class="inline-links">
+                    <a href="tel:+79895089913">+7 (989) 508-99-13</a>
+                    <a href="https://www.salonbutiksofiishevtcovoi.ru/shopbutik" target="_blank" rel="noopener noreferrer">Страница бутика ↗</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <figure class="contacts-right">
+          <img
+            src="assets/street-facade.png"
+            alt="Вход в салон-бутик Софии Шевцовой на ул. Шаумяна, 47В"
+            width="886"
+            height="589"
+            loading="lazy"
+          />
+          <figcaption class="facade-label">Ориентир входа · ул. Шаумяна, 47В</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wide-shell footer-inner">
+      <span>© 2023–2026 Салон-бутик Софии Шевцовой · S BEAUTY</span>
+      <a href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <!-- Smart Floating Dock (appears when services are selected AND calc-bar is offscreen) -->
+  <div class="floating-dock" id="floating-dock" hidden aria-live="polite">
+    <div class="dock-inner">
+      <div class="dock-info">
+        <span class="dock-count" id="dock-count">1 услуга</span>
+        <strong class="dock-total" id="dock-total">2 500 ₽</strong>
+      </div>
+      <div class="dock-actions">
+        <button type="button" class="dock-clear" id="dock-clear" aria-label="Сбросить выбор">×</button>
+        <button type="button" class="btn btn-primary btn-sm" id="dock-book-btn">Записаться →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Single-Screen Apple Booking Sheet with Inline Calendar -->
+  <div class="sheet-backdrop" id="booking-sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden>
+    <div class="sheet-panel">
+      <div class="sheet-header">
+        <h2 id="sheet-title" class="sheet-title">Быстрая запись</h2>
+        <button type="button" class="sheet-close" id="sheet-close" aria-label="Закрыть">×</button>
+      </div>
+
+      <div class="sheet-block" id="sheet-services-block"></div>
+
+      <div class="sheet-block">
+        <div class="sheet-label">Дата визита</div>
+        <div class="day-pills-grid" id="sheet-day-group"></div>
+
+        <div class="mini-calendar" id="mini-calendar" hidden>
+          <div class="cal-header">
+            <button type="button" class="cal-nav-btn" id="cal-prev-month" aria-label="Предыдущий месяц">‹</button>
+            <strong class="cal-month-title" id="cal-month-title"></strong>
+            <button type="button" class="cal-nav-btn" id="cal-next-month" aria-label="Следующий месяц">›</button>
+          </div>
+          <div class="cal-weekdays" aria-hidden="true">
+            <span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span>
+          </div>
+          <div class="cal-days" id="cal-days"></div>
+        </div>
+      </div>
+
+      <div class="sheet-block">
+        <div class="sheet-label">Время</div>
+        <div class="segment-mini" id="sheet-time-group">
+          <button type="button" class="seg-mini-btn is-selected" data-time="Любое (09:00–19:00)">Любое</button>
+          <button type="button" class="seg-mini-btn" data-time="Утро (09:00–12:00)">09–12</button>
+          <button type="button" class="seg-mini-btn" data-time="День (12:00–16:00)">12–16</button>
+          <button type="button" class="seg-mini-btn" data-time="Вечер (16:00–19:00)">16–19</button>
+        </div>
+      </div>
+
+      <div class="sheet-actions">
+        <a
+          id="confirm-yclients-btn"
+          class="btn btn-primary btn-full"
+          href="https://n1408120.yclients.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Записаться в YCLIENTS ↗
+        </a>
+        <a
+          id="confirm-whatsapp-btn"
+          class="btn btn-secondary btn-full"
+          href="https://wa.me/79281704460"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Отправить в WhatsApp ↗
+        </a>
+        <div class="sheet-sub-links">
+          <a id="confirm-telegram-btn" href="https://t.me/salon_butik_sofii_shevcovoi" target="_blank" rel="noopener noreferrer">Telegram ↗</a>
+          <button type="button" id="copy-booking-btn">Скопировать</button>
+          <a href="tel:+79281704460">+7 (928) 170-44-60</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimal Photo Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фото" hidden>
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Закрыть">×</button>
+    <figure class="lightbox-fig">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
