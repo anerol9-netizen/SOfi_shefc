@@ -1,0 +1,44 @@
+[
+  {
+    "file": "assets/interior-entrance.jpg",
+    "source": "https://static.tildacdn.com/tild3165-6238-4332-b662-633661346335/8.jpg",
+    "width": 1000,
+    "height": 750
+  },
+  {
+    "file": "assets/logo-olive.jpg",
+    "source": "https://static.tildacdn.com/tild3464-3733-4237-b064-373732343963/6da5598d-2a3b-473a-8.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "file": "assets/logo-light.png",
+    "source": "https://static.tildacdn.com/tild6535-6466-4337-b563-336462333338/photo.png",
+    "width": 535,
+    "height": 614
+  },
+  {
+    "file": "assets/interior-styling.jpg",
+    "source": "https://static.tildacdn.com/tild3465-3431-4335-b062-653536376239/1.jpg",
+    "width": 1000,
+    "height": 750
+  },
+  {
+    "file": "assets/hair-cosmetics.png",
+    "source": "https://static.tildacdn.com/tild3337-3737-4636-a437-316530626263/2023-09-02_01-52-01.png",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "assets/nail-display.png",
+    "source": "https://static.tildacdn.com/tild3365-3139-4439-a536-303138333738/2023-09-02-01-52-03_.png",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "assets/street-facade.png",
+    "source": "https://static.tildacdn.com/tild6465-3462-4635-b032-623461373161/Screenshot_54.png",
+    "width": 886,
+    "height": 589
+  }
+]
